@@ -113,6 +113,7 @@ Because IDML is an open, documented format, a growing number of layout and desig
 
 ## Conversion & Preview Tools
 
+- [Kit — IDML document page size check](https://kit.chcbz.net/tools/idml-document-page-size-review/) - Checks declared page dimensions in IDML packages or individual spread XML files against a target size locally in the browser.
 - [Markzware IDMarkz](https://markzware.com/products/idmarkz/) - Standalone macOS app to preview INDD files and convert/export them to IDML, QuarkXPress, Affinity Publisher, older InDesign, PDF, and image formats — no InDesign required.
 - [Markzware IDMarkz SE](https://markzware.com/products/idmarkz_se/) - The Windows edition of IDMarkz, focused on INDD → IDML and other DTP targets, with scriptable automation.
 - [Markzware OmniMarkz](https://markzware.com/products/) - Combines Markzware's conversion tools into a single desktop app, including export to IDML and JSON.
