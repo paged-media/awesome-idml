@@ -145,6 +145,7 @@ IDML is the de facto interchange format for translating InDesign documents, beca
 - [Crowdin](https://store.crowdin.com/idml) - Localization platform with native IDML support and configurable segmentation.
 - [Smartling](https://help.smartling.com/hc/en-us/articles/360008144433-Adobe-InDesign-Files-IDML) - Translation management supporting both `.idml` and native `.indd`, plus an InDesign plug-in.
 - [Lokalise](https://docs.lokalise.com/en/articles/6096267-indesign-idml) - TMS with IDML import for translating brochures, magazines, and books.
+- [SimplifyAI](https://simplifyai.com/en/indd/translate) - Translates IDML and INDD files in a browser and returns an editable INDD with the translated text in the original frames.
 - [Smartcat](https://www.smartcat.com/idml-translator/) - AI translation platform with a layout-preserving IDML translation agent.
 - [Transifex](https://www.transifex.com/) - Cloud localization platform with IDML support.
 - [OmegaT](https://omegat.org/) - Free, open-source translation-memory tool (Java) that handles IDML files.
