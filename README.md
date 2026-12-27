@@ -94,6 +94,7 @@ The formal IDML specification and Cookbook were last revised by Adobe for InDesi
 - [markdown-idml-converter](https://github.com/BitAndBlack/markdown-idml-converter) - Markdown → IDML generation.
 - [g16WPIDML](https://github.com/ghifari160/g16WPIDML) - Generate a WordPress post from an InDesign document via IDML.
 - [transpect](https://github.com/transpect) - A complete open-source XML transformation framework with mature IDML import/export, widely used in scholarly and book publishing.
+- [pdf2indd](https://pdf2indd.danielwmorgan.town/) - Free web converter that turns a PDF into an IDML package with named paragraph styles, threaded text, tables, parent pages and a Links folder of images.
 
 ## Applications That Open & Edit IDML
 
