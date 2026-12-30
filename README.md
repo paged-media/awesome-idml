@@ -121,6 +121,7 @@ Because IDML is an open, documented format, a growing number of layout and desig
 - [Markzware PDFMarkz](https://markzware.com/products/pdfmarkz/) - Convert PDF content into InDesign/IDML, Affinity, and QuarkXPress.
 - [Markzware QXPMarkz](https://markzware.com/qxpmarkz/) - Convert QuarkXPress documents to IDML, InDesign, and Affinity Publisher.
 - [Markzware MarkzPortal](https://markzware.com/) - Cloud/SaaS service to preview, preflight, and convert InDesign, PDF, and QuarkXPress files to IDML and other formats in the browser.
+- [SourceBack](https://sourceback.app/) - Web tool that rebuilds editable IDML from PDFs, scans and PowerPoint files, with a free preview, plus free browser tools to view an IDML or count its words.
 
 ## Database & Automated Publishing
 
